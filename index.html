@@ -884,7 +884,9 @@
     el('jaResWrong').textContent = wrong;
     el('jaResSkip').textContent = skip;
     el('jaResAcc').textContent = accuracy + '%';
-
+if (el('jaPercText')) el('jaPercText').textContent = percentile;
+if (el('jaPercBar')) el('jaPercBar').style.width = percentile + '%';
+  
     el('jaTestScreen').classList.add('ja-hidden');
     el('jaResultScreen').classList.remove('ja-hidden');
     renderReview('all');
